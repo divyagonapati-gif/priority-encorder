@@ -1,0 +1,1 @@
+iverilog -o priority_encoder src/priority_encoder.v tb/priority_encoder_tb.v
